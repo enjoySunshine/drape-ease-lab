@@ -1,0 +1,12 @@
+{
+  "name": "drape-ease-lab",
+  "version": "7.5.1",
+  "description": "Drape ease layout",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {"test": "node --test"},
+  "dependencies": {
+    "@turf/helpers": "7.5.1",
+    "@turf/meta": "7.5.1"
+  }
+}
